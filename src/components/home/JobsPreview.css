@@ -1,0 +1,75 @@
+.jobs-preview {
+  padding: 60px 0;
+}
+
+.jobs-preview__head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.jobs-preview__title {
+  margin: 0;
+}
+
+.jobs-preview__subtitle {
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+.jobs-preview__btn {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.jobs-preview__btn:hover {
+  opacity: 0.9;
+}
+
+.jobs-preview__list {
+  margin-top: 18px;
+  display: grid;
+  gap: 14px;
+}
+
+.jobs-preview__card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+}
+
+.jobs-preview__card-title {
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.jobs-preview__meta {
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+.jobs-preview__tags {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.jobs-preview__tag {
+  border: 1px solid #eee;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  background: #fafafa;
+}
+
+.jobs-preview__footer {
+  margin-top: 16px;
+}

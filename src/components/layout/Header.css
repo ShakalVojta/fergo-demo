@@ -1,0 +1,120 @@
+/* HEADER */
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.header-top{
+  background: var(--blue-900);
+  color: #fff;
+  font-size: 12px;
+}
+
+.header-top-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 8px 0;
+}
+
+.header-top-links, .header-top-social{
+  display:flex;
+  gap:14px;
+  align-items:center;
+}
+
+.header-top-links a:hover,
+.header-top-social a:hover {
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.header-main-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 14px 0;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:700;
+  letter-spacing:2px;
+  cursor: pointer;
+}
+
+.logo-img {
+  height: 7rem;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.nav a{
+  opacity: .95;
+  transition: all 0.3s ease;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nav a:hover{
+  opacity: 1;
+  background: rgba(229, 57, 53, 0.08);
+  color: var(--red-600);
+  transform: translateY(-2px);
+}
+
+.auth-buttons{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.btn-link{
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid rgba(229,57,53,.35);
+  color: var(--red-600);
+  font-weight:600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-link:hover {
+  background: var(--red-600);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(229, 57, 53, 0.3);
+}
+
+.btn-primary{
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--red-600);
+  border: 1px solid var(--red-600);
+  color: #fff;
+  font-weight:700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #c62828;
+  border-color: #c62828;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(229, 57, 53, 0.4);
+}

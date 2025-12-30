@@ -1,0 +1,62 @@
+.companies {
+  background: #f2f2f2;
+  padding: 70px 0;
+}
+
+.companies__head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.companies__head h2 {
+  margin-bottom: 6px;
+}
+
+.companies__head p {
+  opacity: 0.75;
+}
+
+.companies__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.company-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #e5e5e5;
+}
+
+.company-card__name {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.company-card__meta {
+  font-size: 14px;
+  opacity: 0.75;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.company-card__btn {
+  margin-top: auto;
+  align-self: flex-start;
+  border: none;
+  background: #1d6eb8;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.company-card__btn:hover {
+  opacity: 0.9;
+}
